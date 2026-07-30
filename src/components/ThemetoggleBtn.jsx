@@ -10,7 +10,7 @@ const ThemetoggleBtn = ({ theme, setTheme }) => {
     setTheme(theme || (preferDarkMode ? "dark" : "light"));
   }, []);
 
-  //It will change the theme
+  //It will change the theme as per the need
   useEffect(() => {
     if (theme === "dark") {
       document.documentElement.classList.add("dark");
