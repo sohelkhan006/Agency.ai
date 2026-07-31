@@ -1,0 +1,14 @@
+import React from "react";
+
+const Title = ({ title, desc }) => {
+  return (
+    <>
+      <h3 className="text-3xl sm:text-5xl font-medium">{title}</h3>
+      <p className="max-w-lg text-center mb-6 text-gray-500 dark:text-white/75">
+        {desc}
+      </p>
+    </>
+  );
+};
+
+export default Title;
