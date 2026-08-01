@@ -5,6 +5,8 @@ import TrustedBy from "./components/TrustedBy";
 import Services from "./components/Services";
 import Ourwork from "./components/Ourwork";
 import Teams from "./components/Teams";
+import ContactUs from "./components/ContactUs";
+import { Toaster } from "react-hot-toast";
 
 const App = () => {
   const [theme, setTheme] = useState(
@@ -12,12 +14,14 @@ const App = () => {
   );
   return (
     <div className="dark:bg-black relative">
+      <Toaster/>
       <Navbar theme={theme} setTheme={setTheme} />
       <Hero/>
       <TrustedBy/>
       <Services/>
       <Ourwork/>
       <Teams/>
+      <ContactUs/>
     </div>
   );
 };

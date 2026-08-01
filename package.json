@@ -8,12 +8,13 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
-    
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
+    "dot-env": "^0.0.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
+    "react-hot-toast": "^2.6.0",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
