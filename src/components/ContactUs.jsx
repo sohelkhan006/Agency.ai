@@ -1,14 +1,11 @@
-import React from "react";
 import Title from "./Title";
 import assets from "../assets/assets";
 import toast from "react-hot-toast";
 
 const ContactUs = () => {
-  const [result, setResult] = React.useState("");
-
   const onSubmit = async (event) => {
     event.preventDefault();
-    setResult("Sending....");
+
     const formData = new FormData(event.target);
 
     formData.append("access_key", "a6a5e7f0-4ccb-4ee9-842a-1d070b21a9a1");
@@ -25,6 +22,7 @@ const ContactUs = () => {
         toast.success("Thank you for your submission.");
         event.target.reset();
       } else {
+        toast.error(data.message);
       }
     } catch (error) {
       toast.error(error.message);
