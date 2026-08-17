@@ -46,7 +46,7 @@ const Navbar = ({ theme, setTheme }) => {
           Our Work
         </a>
         <a
-          href="contact-us"
+          href="#contact-us"
           className="sm:hover:border-b"
           onClick={() => setSidebarOpen(false)}
         >
